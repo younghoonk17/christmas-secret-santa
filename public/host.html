@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>우리들 교회 시크릿 산타</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+    <main class="shell host-shell">
+        <div class="eyebrow">진행자 화면</div>
+        <div class="host-heading">
+            <div>
+                <h1>우리들 교회 시크릿 산타</h1>
+                <p class="lede">모두 참여했나요? 준비가 되면 추첨을 시작하세요.</p>
+            </div>
+            <div class="count-badge"><strong id="count">0</strong><span>참여 인원</span></div>
+        </div>
+        <section class="invite-card">
+            <div>
+                <div class="eyebrow">참여자 초대</div>
+                <h2>QR 코드로 참여하기</h2>
+                <p>휴대폰 카메라로 QR 코드를 스캔해 주세요.</p>
+                <div id="share-url" class="share-url">주소를 준비하는 중…</div>
+            </div><img id="qr" class="qr" alt="참여 페이지 QR 코드">
+        </section>
+        <section class="card host-card">
+            <div class="card-top">
+                <h2>참여자 이름</h2><span id="host-status" class="pill">참여자를 기다리는 중</span>
+            </div>
+            <div id="names" class="names empty">아직 참여한 사람이 없습니다.</div><button id="go" class="go-button" disabled>이름 섞기
+                <span>✦</span></button><button id="remix" class="remix-button hidden" type="button">다시 섞기
+                <span>↻</span></button><button id="reset" class="reset-button" type="button" disabled>새로 시작하기</button>
+            <p id="host-error" class="error" role="alert"></p>
+            <div id="mixing" class="mixing hidden">
+                <div id="mixing-stage" class="mixing-stage">
+                    <div class="orbit-ring"></div>
+                </div>
+                <div class="countdown"><span id="seconds">10</span><small>초</small></div>
+                <h2>이름을 섞는 중…</h2>
+                <p>멋진 짝을 만들고 있습니다.</p>
+            </div>
+            <div id="complete" class="complete hidden">
+                <div id="confetti" class="confetti-burst" aria-hidden="true"></div>
+                <div class="complete-mark">✓</div>
+                <h2>완료</h2>
+                <p>모두에게 비밀 친구가 배정되었습니다.</p>
+            </div>
+        </section>
+        <p class="host-note">배정 결과는 비공개이며 이 화면에는 표시되지 않습니다.</p>
+    </main>
+    <script src="/host.js"></script>
+</body>
+
+</html>
